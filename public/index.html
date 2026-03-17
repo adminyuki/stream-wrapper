@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Stream Wrapper - Datarhei</title>
+    <link rel="stylesheet" href="/css/output.css">
+    <link rel="stylesheet" href="/css/video-js.min.css">
+    <style>
+        body { background: #1a1a1a; color: white; display: flex; justify-content: center; align-items: center; height: 100vh; margin: 0; }
+        .container { width: 90%; max-width: 1000px; }
+        .header { margin-bottom: 20px; text-align: center; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1 class="text-3xl font-bold">Live Stream</h1>
+            <p>Sourced from Datarhei Restreamer</p>
+        </div>
+        <div class="aspect-video bg-black rounded-lg overflow-hidden border border-gray-700">
+            <iframe 
+                src="http://192.168.30.10:6010/memfs/3b4c54e4-4aba-4b7d-ae98-a9ccef1cf262.m3u8" 
+                width="100%" 
+                height="100%" 
+                frameborder="0" 
+                allowfullscreen>
+            </iframe>
+        </div>
+    </div>
+</body>
+</html>
